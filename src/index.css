@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vintage-bg: #fcfbf7;
+  --color-vintage-card: #f4f1ea;
+  --color-vintage-text: #2e2d2a;
+  --color-vintage-muted: #7a746b;
+  --color-vintage-accent: #c97d4c;
+
+  --font-serif: 'Georgia', 'Cambria', serif;
+  --font-sans: 'Inter', 'system-ui', sans-serif;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+:root.dark {
+  --color-vintage-bg: #0f172a;
+  --color-vintage-card: #1e293b;
+  --color-vintage-text: #f8fafc;
+  --color-vintage-muted: #94a3b8;
+}
+
+@utility font-serif-vintage {
+  font-family: var(--font-serif);
+}
+
+/* Global layout reset */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: var(--color-vintage-bg);
+    color: var(--color-vintage-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+  }
+
+  /* Sophisticated Soft Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-vintage-bg);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #dcd7cc;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-vintage-accent);
+  }
+}
