@@ -1,16 +1,29 @@
-# React + Vite
+# 🪐 Heyy All I'm Sunil Subramanian R — Personal  Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, performance-optimized digital canvas and production-ready portfolio engineering architecture designed to benchmark core full-stack capabilities, cloud deployments, and verified technical credentials.
 
-Currently, two official plugins are available:
+Built using **React 19**, **Vite**, and **Tailwind CSS v4** featuring a dual-tone premium vintage luxury typography engine, fluid interface layouts, and reactive interactive components.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🛠️ Core Technology Stack Matrix
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Frontend Library:** React 19 (Component-driven modular breakdown layout)
+* **Build Pipeline & HMR:** Vite (Instantaneous hot module replacement asset compilers)
+* **Styling Engine:** Tailwind CSS v4 (Custom theme variable mapping layout tokens)
+* **Icon Vectors:** React Icons (`fa` design sets)
+* **Deployment Vector:** Vercel Edge Server Infrastructures
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📈 System Architectural Features
+
+### 🌓 Reactive Fluid Theme Engine
+Integrated automated DOM token injectors toggling global states smoothly between an elegant **Ivory Light Minimalist Canvas** and a sophisticated **Luxury Slate Dark Interface Layer** via clean semantic configuration tokens:
+```css
+/* Tailwind CSS v4 System Token Realization */
+:root.dark {
+  --color-vintage-bg: #0f172a;
+  --color-vintage-card: #1e293b;
+  --color-vintage-text: #f8fafc;
+}
